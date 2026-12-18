@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" width="960" height="260" fill="none">
+  <defs>
+    <linearGradient id="hb-bg" x1="0" y1="0" x2="960" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111C14"/>
+      <stop offset="55%" stop-color="#1A2C1E"/>
+      <stop offset="100%" stop-color="#132117"/>
+    </linearGradient>
+    <radialGradient id="hb-glow-1" cx="22%" cy="45%" r="42%">
+      <stop offset="0%" stop-color="#4A6B4D" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#4A6B4D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hb-glow-2" cx="84%" cy="35%" r="36%">
+      <stop offset="0%" stop-color="#D9A441" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#D9A441" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hb-cube-front" x1="48" y1="62" x2="140" y2="162" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5E8562"/>
+      <stop offset="50%" stop-color="#436146"/>
+      <stop offset="100%" stop-color="#2E4530"/>
+    </linearGradient>
+    <linearGradient id="hb-cube-side" x1="138" y1="70" x2="152" y2="168" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2A402D"/>
+      <stop offset="100%" stop-color="#18261A"/>
+    </linearGradient>
+    <linearGradient id="hb-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE08A"/>
+      <stop offset="55%" stop-color="#D9A441"/>
+      <stop offset="100%" stop-color="#B07A1C"/>
+    </linearGradient>
+    <linearGradient id="hb-sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FBF7EF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="hb-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#8FB993" fill-opacity="0.16"/>
+    </pattern>
+    <clipPath id="hb-clip">
+      <rect width="960" height="260" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#hb-clip)">
+    <!-- Base canvas -->
+    <rect width="960" height="260" rx="20" fill="url(#hb-bg)"/>
+    <rect width="960" height="260" fill="url(#hb-dots)"/>
+    <rect width="960" height="260" fill="url(#hb-glow-1)"/>
+    <rect width="960" height="260" fill="url(#hb-glow-2)"/>
+
+    <!-- Subtle animated sheen sweep -->
+    <rect x="-260" y="0" width="220" height="260" fill="url(#hb-sheen)" transform="skewX(-18)">
+      <animate attributeName="x" values="-300;1150" dur="7s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- 3D PeerPick App Tile (Left) -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="4.2s" repeatCount="indefinite"/>
+      <!-- Soft shadow -->
+      <ellipse cx="98" cy="176" rx="44" ry="8" fill="#08100A" fill-opacity="0.55"/>
+      <!-- 3D extruded bevel -->
+      <rect x="55" y="71" width="94" height="94" rx="24" fill="url(#hb-cube-side)"/>
+      <!-- Front glossy tile -->
+      <rect x="49" y="65" width="94" height="94" rx="24" fill="url(#hb-cube-front)" stroke="#9CC8A0" stroke-opacity="0.48" stroke-width="1.4"/>
+      <!-- Cream PeerPick Serif P -->
+      <path d="M81 138V88H101.5C113.5 88 121 94.5 121 105C121 115.5 113.5 122 101.5 122H92V138H81ZM92 112.5H100.5C106.5 112.5 110 109.7 110 105C110 100.3 106.5 97.5 100.5 97.5H92V112.5Z" fill="#FBF7EF"/>
+      <path d="M95.5 101.5L105 105L95.5 108.5V101.5Z" fill="#436146"/>
+      <!-- Top right 3D gold verified badge -->
+      <circle cx="137" cy="72" r="11" fill="#8C5D11" transform="translate(1,1.5)"/>
+      <circle cx="137" cy="72" r="11" fill="url(#hb-gold)" stroke="#FFF2C6" stroke-width="1"/>
+      <path d="M132.5 72.2L135.5 75.2L141.8 69" stroke="#1F2937" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Brand Title & Copy -->
+    <g>
+      <!-- Live Campus Pill -->
+      <rect x="174" y="54" width="244" height="26" rx="13" fill="#233727" stroke="#4A6B4D" stroke-opacity="0.7" stroke-width="1"/>
+      <circle cx="190" cy="67" r="4" fill="#4ADE80">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="202" y="71" fill="#D5E7D7" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="0.9">MITS GWALIOR • @MITSGWL.AC.IN</text>
+
+      <!-- Main Wordmark -->
+      <text x="174" y="128" fill="#FBF7EF" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="700" letter-spacing="-0.8">PeerPick</text>
+
+      <!-- Tagline -->
+      <text x="176" y="158" fill="#C4D3C6" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="500">Student-to-Student Campus Marketplace</text>
+
+      <!-- Feature chips -->
+      <rect x="176" y="177" width="122" height="26" rx="7" fill="#D9A441" fill-opacity="0.16" stroke="#D9A441" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="190" y="194" fill="#F7D388" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600">₹0 Commission</text>
+
+      <rect x="308" y="177" width="146" height="26" rx="7" fill="#4A6B4D" fill-opacity="0.28" stroke="#82B087" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="322" y="194" fill="#CFE7D1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600">Privacy-Gated Deals</text>
+    </g>
+
+    <!-- Right Side: 3D Floating Micro-Cards + Animated Signal Connectors -->
+    <g>
+      <!-- Connector rails -->
+      <path d="M620 82 C660 82, 665 130, 706 130" stroke="#4A6B4D" stroke-width="2" stroke-dasharray="4 4"/>
+      <path d="M620 178 C660 178, 665 130, 706 130" stroke="#D9A441" stroke-opacity="0.7" stroke-width="2" stroke-dasharray="4 4"/>
+
+      <!-- Animated flowing pulses -->
+      <circle r="3.5" fill="#4ADE80">
+        <animateMotion dur="2.6s" repeatCount="indefinite" path="M620 82 C660 82, 665 130, 706 130"/>
+      </circle>
+      <circle r="3.5" fill="#FFE08A">
+        <animateMotion dur="2.6s" begin="1.1s" repeatCount="indefinite" path="M620 178 C660 178, 665 130, 706 130"/>
+      </circle>
+
+      <!-- Card A (Top-Left of cluster): Verified Buyer -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="3.6s" repeatCount="indefinite"/>
+        <rect x="488" y="48" width="136" height="62" rx="12" fill="#0B130D" fill-opacity="0.6" transform="translate(3,4)"/>
+        <rect x="488" y="48" width="136" height="62" rx="12" fill="#1F3323" stroke="#5A835E" stroke-opacity="0.6" stroke-width="1.2"/>
+        <rect x="500" y="61" width="28" height="28" rx="8" fill="#4A6B4D"/>
+        <path d="M509 75.5L512.5 79L519.5 71.5" stroke="#FFE08A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="536" y="72" fill="#FBF7EF" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">Verified ID</text>
+        <text x="536" y="88" fill="#9EC1A2" font-family="Inter, sans-serif" font-size="10" font-weight="500">Google + Campus</text>
+      </g>
+
+      <!-- Card B (Bottom-Left of cluster): Connect Request -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,3; 0,0" dur="3.9s" repeatCount="indefinite"/>
+        <rect x="488" y="148" width="136" height="62" rx="12" fill="#0B130D" fill-opacity="0.6" transform="translate(3,4)"/>
+        <rect x="488" y="148" width="136" height="62" rx="12" fill="#292418" stroke="#D9A441" stroke-opacity="0.55" stroke-width="1.2"/>
+        <rect x="500" y="161" width="28" height="28" rx="8" fill="url(#hb-gold)"/>
+        <path d="M508 175H520M516.5 171.5L520 175L516.5 178.5" stroke="#1F2937" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="536" y="172" fill="#FBF7EF" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">Connect Flow</text>
+        <text x="536" y="188" fill="#E6C682" font-family="Inter, sans-serif" font-size="10" font-weight="500">Locked until OK</text>
+      </g>
+
+      <!-- Card C (Right Hero Summary Card): Handover + Admin -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,-2; 0,2; 0,-2" dur="4.4s" repeatCount="indefinite"/>
+        <rect x="706" y="72" width="206" height="116" rx="15" fill="#0A110C" fill-opacity="0.65" transform="translate(4,5)"/>
+        <rect x="706" y="72" width="206" height="116" rx="15" fill="#FBF7EF" stroke="#FFFFFF" stroke-width="1.2"/>
+        <!-- Mini card header -->
+        <rect x="720" y="86" width="84" height="19" rx="6" fill="#4A6B4D"/>
+        <text x="729" y="99" fill="#FBF7EF" font-family="Inter, sans-serif" font-size="9.5" font-weight="700">CAMPUS PICKUP</text>
+        <circle cx="892" cy="95" r="4" fill="#16A34A">
+          <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+        </circle>
+        <!-- Listing sample -->
+        <text x="720" y="127" fill="#1F2937" font-family="Georgia, serif" font-size="16" font-weight="700">Zero-Fee Handover</text>
+        <text x="720" y="146" fill="#4B5563" font-family="Inter, sans-serif" font-size="11" font-weight="500">Listings · Campus Shops · Admin</text>
+        <!-- Price / status bar -->
+        <rect x="720" y="158" width="66" height="19" rx="5" fill="#D9A441"/>
+        <text x="731" y="171" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="10.5" font-weight="700">₹0 Fee</text>
+        <rect x="794" y="158" width="102" height="19" rx="5" fill="#E8E2D4"/>
+        <text x="805" y="171" fill="#374151" font-family="Inter, sans-serif" font-size="10" font-weight="600">Audit Protected</text>
+      </g>
+    </g>
+
+    <!-- Outer Crisp Border -->
+    <rect x="1" y="1" width="958" height="258" rx="19" stroke="#5E8562" stroke-opacity="0.4" stroke-width="1.5"/>
+  </g>
+</svg>

@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 235" width="960" height="235" fill="none">
+  <defs>
+    <linearGradient id="tf-bg" x1="0" y1="0" x2="960" y2="235" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="50%" stop-color="#172133"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="tf-card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#151E2E"/>
+    </linearGradient>
+    <linearGradient id="tf-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE08A"/>
+      <stop offset="100%" stop-color="#D9A441"/>
+    </linearGradient>
+    <linearGradient id="tf-moss" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#76AE7C"/>
+      <stop offset="100%" stop-color="#4A6B4D"/>
+    </linearGradient>
+    <clipPath id="tf-clip">
+      <rect width="960" height="235" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#tf-clip)">
+    <rect width="960" height="235" rx="18" fill="url(#tf-bg)"/>
+
+    <!-- Top header bar -->
+    <circle cx="34" cy="28" r="4" fill="#4ADE80">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="46" y="32" fill="#E2E8F0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.1">P2P CONNECT-REQUEST TRANSACTION LIFECYCLE</text>
+    <rect x="758" y="17" width="176" height="22" rx="11" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+    <text x="774" y="31.5" fill="#F7D388" font-family="Inter, sans-serif" font-size="10" font-weight="700" letter-spacing="0.6">PRIVACY-GATED ESCROW</text>
+
+    <!-- Connecting Animated Pipeline Paths -->
+    <line x1="226" y1="122" x2="262" y2="122" stroke="#475569" stroke-width="2.5" stroke-dasharray="4 4"/>
+    <line x1="464" y1="122" x2="500" y2="122" stroke="#475569" stroke-width="2.5" stroke-dasharray="4 4"/>
+    <line x1="702" y1="122" x2="738" y2="122" stroke="#475569" stroke-width="2.5" stroke-dasharray="4 4"/>
+
+    <!-- Animated glowing packets moving across stages -->
+    <circle cy="122" r="4" fill="#60A5FA">
+      <animate attributeName="cx" values="226;262" dur="1.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0" dur="1.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cy="122" r="4" fill="#FBBF24">
+      <animate attributeName="cx" values="464;500" dur="1.4s" begin="0.45s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0" dur="1.4s" begin="0.45s" repeatCount="indefinite"/>
+    </circle>
+    <circle cy="122" r="4" fill="#4ADE80">
+      <animate attributeName="cx" values="702;738" dur="1.4s" begin="0.9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0" dur="1.4s" begin="0.9s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- STAGE 1: Verify & Browse -->
+    <g>
+      <rect x="28" y="56" width="198" height="142" rx="14" fill="#090E1A" transform="translate(3,4)"/>
+      <rect x="26" y="54" width="198" height="142" rx="14" fill="url(#tf-card)" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1.2"/>
+      <rect x="42" y="68" width="32" height="32" rx="9" fill="#1D4ED8"/>
+      <path d="M52 84.5L56 88.5L64.5 79.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="136" y="72" width="72" height="20" rx="6" fill="#1E3A8A"/>
+      <text x="148" y="85.5" fill="#93C5FD" font-family="Inter, sans-serif" font-size="10" font-weight="700">STEP 01</text>
+      <text x="42" y="122" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="14" font-weight="700">Verify &amp; Pick</text>
+      <text x="42" y="142" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11.5">Sign in via Google OAuth</text>
+      <text x="42" y="158" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11.5">&amp; @mitsgwl.ac.in mail.</text>
+      <rect x="42" y="170" width="102" height="17" rx="5" fill="#0F172A"/>
+      <text x="50" y="182" fill="#60A5FA" font-family="monospace" font-size="10">active_verified</text>
+    </g>
+
+    <!-- STAGE 2: Connect Request (Pending) -->
+    <g>
+      <rect x="266" y="56" width="198" height="142" rx="14" fill="#090E1A" transform="translate(3,4)"/>
+      <rect x="264" y="54" width="198" height="142" rx="14" fill="url(#tf-card)" stroke="#D9A441" stroke-opacity="0.55" stroke-width="1.2"/>
+      <rect x="280" y="68" width="32" height="32" rx="9" fill="url(#tf-gold)"/>
+      <rect x="289" y="82" width="14" height="10" rx="2.5" fill="#1F2937"/>
+      <path d="M292 82V79C292 76.8 293.8 75 296 75C298.2 75 300 76.8 300 79V82" stroke="#1F2937" stroke-width="2" stroke-linecap="round"/>
+      <rect x="374" y="72" width="72" height="20" rx="6" fill="#45300A"/>
+      <text x="386" y="85.5" fill="#FDE68A" font-family="Inter, sans-serif" font-size="10" font-weight="700">STEP 02</text>
+      <text x="280" y="122" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="14" font-weight="700">Send Request</text>
+      <text x="280" y="142" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11.5">Phone &amp; email stay</text>
+      <text x="280" y="158" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11.5">masked; seller notified.</text>
+      <rect x="280" y="170" width="98" height="17" rx="5" fill="#0F172A"/>
+      <text x="288" y="182" fill="#FBBF24" font-family="monospace" font-size="10">status: pending</text>
+    </g>
+
+    <!-- STAGE 3: Seller Accepts -->
+    <g>
+      <rect x="504" y="56" width="198" height="142" rx="14" fill="#090E1A" transform="translate(3,4)"/>
+      <rect x="502" y="54" width="198" height="142" rx="14" fill="url(#tf-card)" stroke="#4ADE80" stroke-opacity="0.5" stroke-width="1.2"/>
+      <rect x="518" y="68" width="32" height="32" rx="9" fill="url(#tf-moss)"/>
+      <path d="M527 81.5H541L537.5 78M541 86.5H527L530.5 90" stroke="#FBF7EF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="612" y="72" width="72" height="20" rx="6" fill="#143321"/>
+      <text x="624" y="85.5" fill="#86EFAC" font-family="Inter, sans-serif" font-size="10" font-weight="700">STEP 03</text>
+      <text x="518" y="122" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="14" font-weight="700">Seller Accepts</text>
+      <text x="518" y="142" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11.5">Unlocks mutual phone &amp;</text>
+      <text x="518" y="158" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11.5">email; or declines cleanly.</text>
+      <rect x="518" y="170" width="108" height="17" rx="5" fill="#0F172A"/>
+      <text x="526" y="182" fill="#4ADE80" font-family="monospace" font-size="10">status: accepted</text>
+    </g>
+
+    <!-- STAGE 4: Campus Handover -->
+    <g>
+      <rect x="742" y="56" width="192" height="142" rx="14" fill="#090E1A" transform="translate(3,4)"/>
+      <rect x="740" y="54" width="192" height="142" rx="14" fill="url(#tf-card)" stroke="#B5533C" stroke-opacity="0.6" stroke-width="1.2"/>
+      <rect x="756" y="68" width="32" height="32" rx="9" fill="#B5533C"/>
+      <circle cx="772" cy="84" r="6" stroke="#FBF7EF" stroke-width="2"/>
+      <path d="M769.5 84L771.3 85.8L775 82" stroke="#FBF7EF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="844" y="72" width="72" height="20" rx="6" fill="#451A13"/>
+      <text x="856" y="85.5" fill="#FCA5A5" font-family="Inter, sans-serif" font-size="10" font-weight="700">STEP 04</text>
+      <text x="756" y="122" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="14" font-weight="700">Campus Pickup</text>
+      <text x="756" y="142" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11.5">Meet on campus &amp; mark</text>
+      <text x="756" y="158" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11.5">listing sold — ₹0 cut.</text>
+      <rect x="756" y="170" width="118" height="17" rx="5" fill="#0F172A"/>
+      <text x="764" y="182" fill="#FCA5A5" font-family="monospace" font-size="10">sold · closed_sold</text>
+    </g>
+
+    <!-- Outer border -->
+    <rect x="1" y="1" width="958" height="233" rx="17" stroke="#334155" stroke-width="1.5"/>
+  </g>
+</svg>
